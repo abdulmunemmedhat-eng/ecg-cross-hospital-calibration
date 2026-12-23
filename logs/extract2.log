@@ -1,0 +1,9 @@
+DONE ptbxl {'resampled': 0, 'padded': 0, 'cropped': 0, 'short': 0, 'bad_leads': 0, 'errors': 0}
+chapman shard 34000-36000 done, 22.1s for this shard (90.3 rec/s), 22s total
+chapman shard 36000-38000 done, 22.3s for this shard (89.6 rec/s), 44s total
+chapman shard 38000-40000 done, 22.4s for this shard (89.2 rec/s), 67s total
+chapman shard 40000-42000 done, 22.3s for this shard (89.5 rec/s), 89s total
+chapman shard 42000-44000 done, 22.0s for this shard (91.1 rec/s), 111s total
+chapman shard 44000-45152 done, 12.4s for this shard (92.9 rec/s), 124s total
+DONE chapman {'resampled': 11152, 'padded': 0, 'cropped': 0, 'short': 0, 'bad_leads': 0, 'errors': 0}
+ALLDONE

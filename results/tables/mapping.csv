@@ -1,0 +1,72 @@
+variant,class,snomed,abbrev,name,name_source
+base,CD,6374002,BBB,bundle branch block,dx_scored.csv
+broad,CD,6374002,BBB,bundle branch block,dx_scored.csv
+base,CD,27885002,3AVB,3 degree atrioventricular block,ConditionNames_SNOMED-CT.csv
+broad,CD,27885002,3AVB,3 degree atrioventricular block,ConditionNames_SNOMED-CT.csv
+base,CD,28189009,2AVB2,2 degree atrioventricular block(Type two),ConditionNames_SNOMED-CT.csv
+broad,CD,28189009,2AVB2,2 degree atrioventricular block(Type two),ConditionNames_SNOMED-CT.csv
+broad,CD,50799005,AVD,atrioventricular dissociation,dx_unscored.csv
+base,CD,54016002,2AVB1,2 degree atrioventricular block(Type one),ConditionNames_SNOMED-CT.csv
+broad,CD,54016002,2AVB1,2 degree atrioventricular block(Type one),ConditionNames_SNOMED-CT.csv
+base,CD,59118001,RBBB,right bundle branch block,ConditionNames_SNOMED-CT.csv
+broad,CD,59118001,RBBB,right bundle branch block,ConditionNames_SNOMED-CT.csv
+strict,CD,59118001,RBBB,right bundle branch block,ConditionNames_SNOMED-CT.csv
+broad,CD,74390002,WPW,WPW,ConditionNames_SNOMED-CT.csv
+base,CD,164909002,LFBBB,left front bundle branch block,ConditionNames_SNOMED-CT.csv
+broad,CD,164909002,LFBBB,left front bundle branch block,ConditionNames_SNOMED-CT.csv
+strict,CD,164909002,LFBBB,left front bundle branch block,ConditionNames_SNOMED-CT.csv
+broad,CD,164942001,FQRS,fQRS Wave,ConditionNames_SNOMED-CT.csv
+base,CD,195042002,2AVB,2 degree atrioventricular block,ConditionNames_SNOMED-CT.csv
+broad,CD,195042002,2AVB,2 degree atrioventricular block,ConditionNames_SNOMED-CT.csv
+broad,CD,195060002,VPE,ventricular preexcitation,ConditionNames_SNOMED-CT.csv
+base,CD,233917008,AVB,atrioventricular block,ConditionNames_SNOMED-CT.csv
+broad,CD,233917008,AVB,atrioventricular block,ConditionNames_SNOMED-CT.csv
+base,CD,270492004,1AVB,1 degree atrioventricular block,ConditionNames_SNOMED-CT.csv
+broad,CD,270492004,1AVB,1 degree atrioventricular block,ConditionNames_SNOMED-CT.csv
+base,CD,445118002,LAnFB,left anterior fascicular block,dx_scored.csv
+broad,CD,445118002,LAnFB,left anterior fascicular block,dx_scored.csv
+base,CD,698252002,IVB,Intraventricular block,ConditionNames_SNOMED-CT.csv
+broad,CD,698252002,IVB,Intraventricular block,ConditionNames_SNOMED-CT.csv
+base,CD,713426002,IRBBB,incomplete right bundle branch block,dx_scored.csv
+broad,CD,713426002,IRBBB,incomplete right bundle branch block,dx_scored.csv
+base,CD,713427006,CRBBB,complete right bundle branch block,dx_scored.csv
+broad,CD,713427006,CRBBB,complete right bundle branch block,dx_scored.csv
+base,CD,733534002,CLBBB,complete left bundle branch block,dx_scored.csv
+broad,CD,733534002,CLBBB,complete left bundle branch block,dx_scored.csv
+base,HYP,55827005,LVHV,left ventricular high voltage,dx_unscored.csv
+broad,HYP,55827005,LVHV,left ventricular high voltage,dx_unscored.csv
+base,HYP,89792004,RVH,right ventricle hypertrophy,ConditionNames_SNOMED-CT.csv
+broad,HYP,89792004,RVH,right ventricle hypertrophy,ConditionNames_SNOMED-CT.csv
+base,HYP,164873001,LVH,left ventricle hypertrophy,ConditionNames_SNOMED-CT.csv
+broad,HYP,164873001,LVH,left ventricle hypertrophy,ConditionNames_SNOMED-CT.csv
+strict,HYP,164873001,LVH,left ventricle hypertrophy,ConditionNames_SNOMED-CT.csv
+base,HYP,446358003,RAH,right atrial hypertrophy,ConditionNames_SNOMED-CT.csv
+broad,HYP,446358003,RAH,right atrial hypertrophy,ConditionNames_SNOMED-CT.csv
+broad,HYP,67751000119106,RAHV,right atrial  high voltage,dx_unscored.csv
+base,MI,54329005,AnMI,anterior myocardial infarction,dx_unscored.csv
+broad,MI,54329005,AnMI,anterior myocardial infarction,dx_unscored.csv
+base,MI,57054005,AMI,acute myocardial infarction,dx_unscored.csv
+broad,MI,57054005,AMI,acute myocardial infarction,dx_unscored.csv
+base,MI,164865005,MISW,Myocardial infraction in the side wall,ConditionNames_SNOMED-CT.csv
+broad,MI,164865005,MISW,Myocardial infraction in the side wall,ConditionNames_SNOMED-CT.csv
+strict,MI,164865005,MISW,Myocardial infraction in the side wall,ConditionNames_SNOMED-CT.csv
+base,STTC,55930002,STC,s t changes,dx_unscored.csv
+broad,STTC,55930002,STC,s t changes,dx_unscored.csv
+base,STTC,59931005,TWO,T wave opposite,ConditionNames_SNOMED-CT.csv
+broad,STTC,59931005,TWO,T wave opposite,ConditionNames_SNOMED-CT.csv
+base,STTC,164930006,STE,ST extension,ConditionNames_SNOMED-CT.csv
+broad,STTC,164930006,STE,ST extension,ConditionNames_SNOMED-CT.csv
+strict,STTC,164930006,STE,ST extension,ConditionNames_SNOMED-CT.csv
+base,STTC,164931005,STTU,ST tilt up,ConditionNames_SNOMED-CT.csv
+broad,STTC,164931005,STTU,ST tilt up,ConditionNames_SNOMED-CT.csv
+strict,STTC,164931005,STTU,ST tilt up,ConditionNames_SNOMED-CT.csv
+base,STTC,164934002,TWC,T wave Change,ConditionNames_SNOMED-CT.csv
+broad,STTC,164934002,TWC,T wave Change,ConditionNames_SNOMED-CT.csv
+broad,STTC,164937009,UW,U wave,ConditionNames_SNOMED-CT.csv
+broad,STTC,428417006,ERV,Early repolarization of the ventricles,ConditionNames_SNOMED-CT.csv
+base,STTC,428750005,STTC,ST-T Change,ConditionNames_SNOMED-CT.csv
+broad,STTC,428750005,STTC,ST-T Change,ConditionNames_SNOMED-CT.csv
+strict,STTC,428750005,STTC,ST-T Change,ConditionNames_SNOMED-CT.csv
+base,STTC,429622005,STDD,ST drop down,ConditionNames_SNOMED-CT.csv
+broad,STTC,429622005,STDD,ST drop down,ConditionNames_SNOMED-CT.csv
+strict,STTC,429622005,STDD,ST drop down,ConditionNames_SNOMED-CT.csv

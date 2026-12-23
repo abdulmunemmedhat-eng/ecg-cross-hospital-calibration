@@ -1,0 +1,11 @@
+direction,model,eval set,n,ECE raw,ECE temperature-scaled,Brier raw,Brier temperature-scaled
+A_PTBXL_to_Chapman,logreg,in_domain,2198,0.014,0.011,0.113,0.113
+A_PTBXL_to_Chapman,logreg,cross,43656,0.114,0.118,0.136,0.136
+A_PTBXL_to_Chapman,logreg,cross_test,6545,0.113,0.117,0.135,0.134
+B_Chapman_to_PTBXL,logreg,in_domain,6545,0.008,0.009,0.072,0.072
+B_Chapman_to_PTBXL,logreg,cross,2198,0.166,0.165,0.209,0.208
+A_PTBXL_to_Chapman__mlp,mlp,in_domain,2198,0.038,0.018,0.110,0.109
+A_PTBXL_to_Chapman__mlp,mlp,cross,43656,0.123,0.129,0.141,0.138
+A_PTBXL_to_Chapman__mlp,mlp,cross_test,6545,0.125,0.131,0.140,0.137
+B_Chapman_to_PTBXL__mlp,mlp,in_domain,6545,0.010,0.010,0.057,0.057
+B_Chapman_to_PTBXL__mlp,mlp,cross,2198,0.201,0.192,0.230,0.228

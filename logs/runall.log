@@ -1,0 +1,18 @@
+PTB-XL split rows [15023, 1942, 1904]; Chapman split 31608/6771/6772
+sensitivity
+sensitivity direction B, variant strict
+sensitivity direction B, variant broad
+MLP (secondary model)
+error analysis
+figures
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/workspace/ecg/repo/src/run_all.py", line 157, in <module>
+    main()
+  File "/workspace/ecg/repo/src/run_all.py", line 152, in main
+    _report()
+NameError: name '_report' is not defined
+EXIT=1

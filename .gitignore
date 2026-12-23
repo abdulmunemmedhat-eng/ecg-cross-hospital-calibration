@@ -1,0 +1,5 @@
+results/features/
+results/parts/
+__pycache__/
+*.pyc
+.DS_Store
