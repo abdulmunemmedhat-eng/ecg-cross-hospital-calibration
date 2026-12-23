@@ -428,7 +428,8 @@ This is a sensitivity analysis, not a correction. The headline numbers score eve
 and they stay the headline; filtering on the label also moves the prevalence, so the filtered
 numbers answer a different question rather than a better version of the same one. The size of
 the effect depends on the aggregation: the **mean of the five per-class ECEs** moves only from
-0.125 to 0.108, while the **pooled** figure moves from 0.114 to 0.054. And for the
+0.125 to 0.108, while the **pooled** figure, computed on the same labelled subset, moves from
+0.114 to 0.054. And for the
 Chapman-to-Chapman evaluation the labelled subset is *worse* for the two classes whose
 prevalence the filter moves most: NORM 0.100 and STTC 0.149.
 

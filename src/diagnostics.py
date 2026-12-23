@@ -91,6 +91,10 @@ def labeled_only(y, p, classes, labeled):
     # pooled ECE that the headline uses
     out["mean_ece_all"] = float(np.mean(ece_all))
     out["mean_ece_labeled"] = float(np.mean(ece_lab))
+    # the pooled figures restricted to the labelled records, so that the
+    # sensitivity analysis can be compared with the headline on the same scale
+    out["pooled_ece_labeled"] = metrics.ece(y[labeled].ravel(), p[labeled].ravel())
+    out["pooled_brier_labeled"] = metrics.brier(y[labeled].ravel(), p[labeled].ravel())
     return out
 
 
